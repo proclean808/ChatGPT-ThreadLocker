@@ -1,0 +1,13 @@
+{
+  "date": "2026-09-19",
+  "canonical_repo": "proclean808/PlatFormula-One-v2",
+  "export_repo": "proclean808/ChatGPT-ThreadLocker",
+  "captured_exports": [
+    "canonical repo correction",
+    "conversational agentic front door",
+    "functional audit/resource registry",
+    "Hermes + Vercel execution stack"
+  ],
+  "capture_policy": "raw-first; append-only evidence; classify/dedupe downstream",
+  "status": "bootstrap"
+}
